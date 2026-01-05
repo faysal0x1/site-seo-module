@@ -1,0 +1,13 @@
+{
+    "name": "SiteSeo",
+    "alias": "site-seo",
+    "description": "Site SEO management module",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "App\\Modules\\SiteSeo\\Providers\\SiteSeoModuleServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

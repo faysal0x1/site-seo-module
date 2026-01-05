@@ -1,0 +1,38 @@
+{
+    "name": "faysal0x1/site-seo-module",
+    "description": "Site SEO management module for Laravel.",
+    "type": "laravel-module",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "module",
+        "seo"
+    ],
+    "authors": [
+        {
+            "name": "Faysal",
+            "homepage": "https://github.com/faysal0x1"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "nwidart/laravel-modules": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\Modules\\SiteSeo\\": ""
+        },
+        "classmap": [
+            "database/seeders",
+            "database/factories"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "App\\Modules\\SiteSeo\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "module-dir": "Modules"
+    }
+}
